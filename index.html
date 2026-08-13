@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GONKIZ | Lanches</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#111;color:#fff}
+header{min-height:78vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;
+background:linear-gradient(#0009,#000b),url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1800&q=80') center/cover}
+.hero h1{font-size:clamp(3.5rem,12vw,7rem);font-weight:900;letter-spacing:3px}
+.hero p{font-size:1.2rem;margin:12px 0 28px;color:#eee}
+.btn{display:inline-block;background:#e51b23;color:#fff;text-decoration:none;padding:15px 25px;border-radius:12px;font-weight:800;margin:5px}
+.btn.instagram{background:#fff;color:#111}
+section{padding:55px 7%}
+h2{text-align:center;font-size:2.2rem;margin-bottom:35px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:#1c1c1c;border-radius:18px;overflow:hidden;box-shadow:0 8px 25px #0008}
+.card img{width:100%;height:210px;object-fit:cover}
+.card .info{padding:20px}
+.card h3{font-size:1.35rem;margin-bottom:8px}
+.card p{color:#bbb;line-height:1.5;margin-bottom:15px}
+.price{font-size:1.3rem;font-weight:900;color:#ff3038}
+.about{text-align:center;background:#181818}
+.about p{max-width:700px;margin:auto;color:#ccc;line-height:1.7}
+footer{text-align:center;padding:28px;background:#090909;color:#aaa}
+.social{margin-top:12px}
+@media(max-width:500px){header{min-height:70vh}.hero p{font-size:1rem}section{padding:45px 5%}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hero">
+    <h1>GONKIZ</h1>
+    <p>Seu lanche favorito, do jeito que você gosta.</p>
+    <a class="btn" href="https://wa.me/5511913289389" target="_blank">PEDIR PELO WHATSAPP</a>
+    <a class="btn instagram" href="https://instagram.com/gonkiz_food" target="_blank">INSTAGRAM</a>
+  </div>
+</header>
+
+<section>
+  <h2>🍔 Nosso Cardápio</h2>
+  <div class="menu">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80" alt="Hambúrguer">
+      <div class="info">
+        <h3>XGONKIZ</h3>
+        <p>Hambúrguer GONKIZ com queijo, salada e calabresa.</p>
+        <div class="price">Consulte o preço</div>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=900&q=80" alt="X-Salada">
+      <div class="info">
+        <h3>XSALADA</h3>
+        <p>Um clássico caprichado para matar a fome.</p>
+        <div class="price">Consulte o preço</div>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?auto=format&fit=crop&w=900&q=80" alt="X-Calabresa">
+      <div class="info">
+        <h3>XCALABRESA</h3>
+        <p>Uma opção especial para quem ama calabresa.</p>
+        <div class="price">Consulte o preço</div>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=900&q=80" alt="Combo">
+      <div class="info">
+        <h3>COMBOS GONKIZ</h3>
+        <p>Confira nossos combos e escolha o seu favorito.</p>
+        <div class="price">Consulte o preço</div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="about">
+  <h2>Peça seu GONKIZ</h2>
+  <p>Estamos prontos para preparar seu lanche. Clique no botão abaixo e faça seu pedido pelo WhatsApp.</p>
+  <br>
+  <a class="btn" href="https://wa.me/5511913289389?text=Olá%20GONKIZ!%20Quero%20fazer%20um%20pedido." target="_blank">FAZER PEDIDO</a>
+</section>
+
+<footer>
+  <strong>GONKIZ</strong>
+  <div class="social">WhatsApp: (11) 91328-9389 · Instagram: @gonkiz_food</div>
+  <div style="margin-top:10px">© 2026 GONKIZ. Todos os direitos reservados.</div>
+</footer>
+
+</body>
+</html>
